@@ -1,0 +1,66 @@
+
+/* .box {
+    background-color: brown;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    
+} */
+
+
+:root{
+    --bg: #0f172a;
+    --card: #0b1220;
+    --text: #e6eef8;
+    --accent: #7dd3fc;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+  }
+
+  html,body{
+    height:100%;
+    margin:0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg, var(--bg), #071028 80%);
+    color:var(--text);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .clock-card{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    padding:28px 36px;
+    border-radius:16px;
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    text-align:center;
+    min-width:240px;
+  }
+
+  .label{
+    font-size:0.85rem;
+    opacity:0.7;
+    margin-bottom:8px;
+  }
+
+  .time{
+    font-family: var(--mono);
+    font-size:3.2rem;
+    letter-spacing:0.02em;
+    color:var(--accent);
+    margin:0;
+  }
+
+  .seconds-small{
+    display:inline-block;
+    vertical-align:top;
+    font-size:1.2rem;
+    color:var(--text);
+    margin-left:6px;
+    opacity:0.9;
+  }
+
+  /* responsive */
+  @media (max-width:420px){
+    .time{ font-size:2.4rem; }
+    .clock-card{ padding:20px; border-radius:12px; }
+  }
